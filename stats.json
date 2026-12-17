@@ -1,0 +1,48 @@
+{
+  "train_rows": 3000,
+  "eval_rows": 209,
+  "train_by_category": {
+    "sum_range": 220,
+    "average_range": 220,
+    "count": 140,
+    "min_max": 180,
+    "if_threshold": 260,
+    "if_text": 160,
+    "countif": 240,
+    "sumif_avgif": 220,
+    "vlookup": 220,
+    "xlookup": 180,
+    "round_avg": 140,
+    "arithmetic": 240,
+    "if_andor": 180,
+    "multi_criteria": 160,
+    "text": 120,
+    "profit": 120
+  },
+  "eval_by_category": {
+    "sum_range": 15,
+    "average_range": 14,
+    "count": 9,
+    "min_max": 12,
+    "if_threshold": 15,
+    "if_text": 15,
+    "countif": 15,
+    "sumif_avgif": 12,
+    "vlookup": 14,
+    "xlookup": 13,
+    "round_avg": 14,
+    "arithmetic": 15,
+    "if_andor": 15,
+    "multi_criteria": 11,
+    "text": 5,
+    "profit": 15
+  },
+  "validation_failures_train": {},
+  "validation_failures_eval": {},
+  "eval_overlap_removed": 31,
+  "convention": "Google Sheets (pemisah koma, desimal titik)",
+  "seeds": {
+    "train": 20261203,
+    "eval": 777
+  }
+}
